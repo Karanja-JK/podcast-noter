@@ -1,0 +1,42 @@
+body {
+    width: 300px;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  #timestamp {
+    margin-bottom: 10px;
+  }
+  
+  #noteInput {
+    width: 100%;
+    height: 100px;
+    margin-bottom: 10px;
+  }
+  
+  #saveNote {
+    width: 100%;
+    padding: 5px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  #status {
+    margin-top: 10px;
+    color: #4CAF50;
+  }
+  
+  #recentNotes {
+    margin-top: 20px;
+  }
+  
+  #notesList {
+    padding-left: 20px;
+  }
